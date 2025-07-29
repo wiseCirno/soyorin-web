@@ -1,0 +1,31 @@
+{
+  "page": {
+    "home": {
+      "footer": {
+        "contact": "联系",
+        "image_source": "图源"
+      }
+    },
+    "footer": {
+      "contact": {
+        "card_header": {
+          "main_developer": "主要开发者",
+          "contact_email": "联系邮箱",
+          "become_a_collaborator": "成为协作者",
+          "credits": "致谢"
+        },
+        "description": {
+          "contact_email_description": "您可以手动复制邮箱地址，或通过下方按钮直接撰写新邮件",
+          "become_a_collaborator_description": "本站处在早期开发中，您的贡献可以一起推动本站的建设！"
+        },
+        "button": {
+          "qq_mail": "QQ邮箱",
+          "github_repository": "GitHub 仓库"
+        }
+      },
+      "image_source": {
+        "notice": "点击 [标题/画师] 可分别查看 [出处/画师账号]。"
+      }
+    }
+  }
+}

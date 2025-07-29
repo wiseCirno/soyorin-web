@@ -1,0 +1,31 @@
+{
+  "page": {
+    "home": {
+      "footer": {
+        "contact": "お問い合わせ",
+        "image_source": "画像出典"
+      }
+    },
+    "footer": {
+      "contact": {
+        "card_header": {
+          "main_developer": "メイン開発者",
+          "contact_email": "お問い合わせメール",
+          "become_a_collaborator": "協力者になる",
+          "credits": "謝辞"
+        },
+        "description": {
+          "contact_email_description": "メールアドレスを手動でコピーするか、下のボタンから直接新しいメールを作成できます。",
+          "become_a_collaborator_description": "このサイトはまだ開発の初期段階にあります。あなたの貢献がサイトの進捗を共に推進します！"
+        },
+        "button": {
+          "qq_mail": "QQメール",
+          "github_repository": "GitHub リポジトリ"
+        }
+      },
+      "image_source": {
+        "notice": "[タイトル/アーティスト] をクリックすると、それぞれ [出典/アーティストアカウント] を表示できます。"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "page": {
+    "home": {
+      "footer": {
+        "contact": "Contact",
+        "image_source": "Image Source"
+      }
+    },
+    "footer": {
+      "contact": {
+        "card_header": {
+          "main_developer": "Main Developer",
+          "contact_email": "Contact Email",
+          "become_a_collaborator": "Become a Collaborator",
+          "credits": "Credits"
+        },
+        "description": {
+          "contact_email_description": "You can manually copy the email address or compose a new email directly using the button below.",
+          "become_a_collaborator_description": "This site is in its early stages of development. Your contributions can help drive its progress!"
+        },
+        "button": {
+          "qq_mail": "QQ Mail",
+          "github_repository": "GitHub Repository"
+        }
+      },
+      "image_source": {
+        "notice": "Click on [Title/Artist] to view [Source/Artist Account] respectively."
+      }
+    }
+  }
+}

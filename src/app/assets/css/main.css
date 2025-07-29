@@ -1,0 +1,169 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@font-face {
+    font-family: "Pacifico-Regular";
+    font-display: swap;
+    src: url("../fonts/Pacifico-Regular.ttf") format("truetype");
+}
+
+@theme {
+    --font-title: "Pacifico-Regular";
+}
+
+:root {
+    --color-primary: #48aeff;
+    --color-primary-50: #f0f7ff;
+    --color-primary-100: #eaf4ff;
+    --color-primary-200: #dff0ff;
+    --color-primary-300: #cbe7ff;
+    --color-primary-400: #94cdff;
+    --color-primary-500: #48aeff;
+    --color-primary-600: #006bff;
+    --color-primary-700: #0059ed;
+    --color-primary-800: #005ff2;
+    --color-primary-900: #00235a;
+    --color-primary-950: #00235a;
+
+    --color-warning: #ffa600;
+    --color-warning-50: #fff6df;
+    --color-warning-100: #fff4d0;
+    --color-warning-200: #fff1c2;
+    --color-warning-300: #ffdc73;
+    --color-warning-400: #ffc644;
+    --color-warning-500: #ffa600;
+    --color-warning-600: #ffaf00;
+    --color-warning-700: #ff9200;
+    --color-warning-800: #a94d00;
+    --color-warning-900: #561a00;
+    --color-warning-950: #561a00;
+
+    --color-error: #ff676c;
+    --color-error-50: #ffeef0;
+    --color-error-100: #ffe8ea;
+    --color-error-200: #ffe3e5;
+    --color-error-300: #ffd8d6;
+    --color-error-400: #ffb1b4;
+    --color-error-500: #ff676c;
+    --color-error-600: #fc0336;
+    --color-error-700: #ea001c;
+    --color-error-800: #d8001c;
+    --color-error-900: #47000b;
+    --color-error-950: #47000b;
+
+    --color-neutral: #a9a9a9;
+    --color-neutral-50: #f2f2f2;
+    --color-neutral-100: #ebebeb;
+    --color-neutral-200: #e6e6e6;
+    --color-neutral-300: #ebebeb;
+    --color-neutral-400: #cacaca;
+    --color-neutral-500: #a9a9a9;
+    --color-neutral-600: #8f8f8f;
+    --color-neutral-700: #7d7d7d;
+    --color-neutral-800: #666666;
+    --color-neutral-900: #171717;
+    --color-neutral-950: #171717;
+
+    --color-white: #ffffff;
+    --color-white-secondary: #fafafa;
+    --color-black: #000000;
+    --color-black-secondary: #0a0a0a;
+
+    --ui-text-dimmed: var(--color-neutral-800);
+    --ui-text-muted: var(--color-neutral-800);
+    --ui-text-toned: var(--color-neutral-800);
+    --ui-text: var(--color-neutral-900);
+    --ui-text-highlighted: var(--color-neutral-900);
+    --ui-text-inverted: var(--color-neutral-50);
+
+    --ui-bg: var(--color-white);
+    --ui-bg-muted: var(--color-neutral-50);
+    --ui-bg-elevated: var(--color-neutral-100);
+    --ui-bg-accented: var(--color-neutral-200);
+    --ui-bg-inverted: var(--color-neutral-900);
+
+    --ui-border: var(--color-neutral-100);
+    --ui-border-muted: var(--color-neutral-100);
+    --ui-border-accented: var(--color-neutral-200);
+    --ui-border-inverted: var(--color-neutral-900);
+}
+
+.dark {
+    --color-primary: #0090ff;
+    --color-primary-50: #06193a;
+    --color-primary-100: #012249;
+    --color-primary-200: #002e62;
+    --color-primary-300: #003674;
+    --color-primary-400: #00418c;
+    --color-primary-500: #0090ff;
+    --color-primary-600: #006efe;
+    --color-primary-700: #005be8;
+    --color-primary-800: #47a8ff;
+    --color-primary-900: #ebf6ff;
+    --color-primary-950: #ebf6ff;
+
+    --color-warning: #ee9a00;
+    --color-warning-50: #291700;
+    --color-warning-100: #371900;
+    --color-warning-200: #512800;
+    --color-warning-300: #5b3000;
+    --color-warning-400: #703f00;
+    --color-warning-500: #ee9a00;
+    --color-warning-600: #ffaf00;
+    --color-warning-700: #ff9200;
+    --color-warning-800: #ff9200;
+    --color-warning-900: #fff2d5;
+    --color-warning-950: #fff2d5;
+
+    --color-error: #f22f40;
+    --color-error-50: #330911;
+    --color-error-100: #440c13;
+    --color-error-200: #5e0f17;
+    --color-error-300: #6f111c;
+    --color-error-400: #891520;
+    --color-error-500: #f22f40;
+    --color-error-600: #f13342;
+    --color-error-700: #e2162a;
+    --color-error-800: #ff565e;
+    --color-error-900: #ffe9ed;
+    --color-error-950: #ffe9ed;
+
+    --color-neutral: #878787;
+    --color-neutral-50: #191919;
+    --color-neutral-100: #1f1f1f;
+    --color-neutral-200: #292929;
+    --color-neutral-300: #2e2e2e;
+    --color-neutral-400: #454545;
+    --color-neutral-500: #878787;
+    --color-neutral-600: #8f8f8f;
+    --color-neutral-700: #7d7d7d;
+    --color-neutral-800: #a1a1a1;
+    --color-neutral-900: #ededed;
+    --color-neutral-950: #ededed;
+
+    --ui-bg: var(--color-black-secondary);
+}
+
+.bg-secondary {
+    background-color: var(--color-white-secondary);
+}
+
+.dark .bg-secondary {
+    background-color: var(--color-black);
+}
+
+.bg-gaussian-blur {
+    @apply backdrop-blur-lg bg-white/75;
+}
+
+.dark .bg-gaussian-blur {
+    @apply backdrop-blur-lg bg-black/65;
+}
+
+.gaussian-blur {
+    @apply blur-lg opacity-20;
+}
+
+.dark .gaussian-blur {
+    @apply blur-lg opacity-20;
+}
